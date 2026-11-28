@@ -3,10 +3,10 @@ export const BRAND_NAME = "Krisna Bali Tour & Transport"
 export const BRAND_INITIAL = "K"
 
 // Every booking and payment goes through these two channels.
-export const WHATSAPP_NUMBER = "62881037512641"
-export const WHATSAPP_DISPLAY = "+62 881 0375 12641"
-export const WECHAT_ID = "wxid_tz213yzqzud422"
-export const EMAIL = "donitamba094@gmail.com"
+export const WHATSAPP_NUMBER = "6282339052129"
+export const WHATSAPP_DISPLAY = "+62 823 3905 2129"
+export const WECHAT_ID = "wxid_15biqx8mnt0d12"
+export const EMAIL = "Krisnaanugrah39@gmail.com"
 
 /** A WhatsApp chat link with the message already typed in. */
 export function waLink(text: string) {
