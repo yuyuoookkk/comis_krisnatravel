@@ -82,6 +82,34 @@ export const tours: Tour[] = [
     img: "/assets/dest-lovina.jpg",
     desc: "Lovina on the north coast, known for sunrise dolphin trips.",
   },
+  {
+    id: "tanah-lot",
+    name: "Tanah Lot Sunset Tour",
+    alt: "Tanah Lot",
+    img: "/assets/dest-canggu.jpg",
+    desc: "The sea temple of Tanah Lot at sunset, with Canggu or Seminyak on the way.",
+  },
+  {
+    id: "bedugul",
+    name: "Bedugul Tour",
+    alt: "Bedugul",
+    img: "/assets/dest-kintamani.jpg",
+    desc: "Cool highlands with Ulun Danu Beratan temple on the lake and the Handara gate.",
+  },
+  {
+    id: "waterfall",
+    name: "Bali Waterfall Tour",
+    alt: "Waterfalls",
+    img: "/assets/dest-ubud.jpg",
+    desc: "Tegenungan, Tukad Cepung and other waterfalls around Ubud, with time to swim.",
+  },
+  {
+    id: "batur",
+    name: "Mount Batur Sunrise Tour",
+    alt: "Mount Batur",
+    img: "/assets/dest-amed.jpg",
+    desc: "An early start for the sunrise at Mount Batur, then breakfast and the Kintamani view.",
+  },
 ]
 
 export interface WeddingCar {
