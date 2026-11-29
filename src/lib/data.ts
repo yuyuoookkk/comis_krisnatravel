@@ -34,11 +34,11 @@ export const tours: Tour[] = [
     desc: "A day around the island with a private driver, planned around where you stay.",
   },
   {
-    id: "kayak",
-    name: "Kayak Ubud Kintamani Tour",
+    id: "ubud-kintamani",
+    name: "Ubud Kintamani Tour",
     alt: "Kintamani",
     img: "/assets/dest-kintamani.jpg",
-    desc: "A kayak day between Ubud and Kintamani, with your driver for the road.",
+    desc: "A day from Ubud up to Kintamani, with your driver for the road.",
   },
   {
     id: "ubud",
