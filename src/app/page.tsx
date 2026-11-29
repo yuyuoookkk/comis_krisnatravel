@@ -5,6 +5,7 @@ import Tours from "@/components/Tours"
 import Fleet from "@/components/Fleet"
 import Booking from "@/components/Booking"
 import Wedding from "@/components/Wedding"
+import Reviews from "@/components/Reviews"
 import Footer from "@/components/Footer"
 
 export default function Home() {
@@ -19,6 +20,7 @@ export default function Home() {
         <Fleet />
         <Booking />
         <Wedding />
+        <Reviews />
       </main>
       <div className="poleng" aria-hidden="true" />
       <Footer />

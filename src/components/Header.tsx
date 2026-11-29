@@ -8,6 +8,7 @@ const links = [
   { href: "#fleet", label: "Cars" },
   { href: "#book", label: "Book" },
   { href: "#wedding", label: "Wedding" },
+  { href: "#reviews", label: "Reviews" },
 ]
 
 export default function Header() {

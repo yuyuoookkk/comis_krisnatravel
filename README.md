@@ -52,3 +52,11 @@ the price, and the WeChat button copies the WeChat ID.
   flight and hotel the client types. It can be sent on WhatsApp or copied for WeChat.
 - The WeChat buttons copy the WeChat ID. If the browser refuses, the button asks the client
   to select the text, and the ID is always shown as text nearby.
+
+## Guest reviews
+
+Visitors send a star rating and a written review from the "What our guests say" section.
+Nothing shows publicly until you publish it at `/admin`. Reviews are stored in Supabase.
+Setup, the admin login and how the access rules work are in [`supabase/README.md`](./supabase/README.md).
+Until the two `NEXT_PUBLIC_SUPABASE_*` variables are set, the section shows a WhatsApp button
+instead of the form, and `/admin` says it is not set up.
