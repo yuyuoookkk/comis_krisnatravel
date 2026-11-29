@@ -424,10 +424,10 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 
 /* ---------- guest reviews ---------- */
 .stars { display: inline-flex; gap: 3px; }
-.stars svg { fill: none; stroke: rgba(244, 236, 221, 0.35); stroke-width: 1.5; stroke-linejoin: round; }
-.stars svg.on { fill: var(--gold); stroke: var(--gold); }
+.stars svg, .rate svg { fill: none; stroke: rgba(244, 236, 221, 0.35); stroke-width: 1.5; stroke-linejoin: round; }
+.stars svg.on, .rate svg.on { fill: var(--gold); stroke: var(--gold); }
 
-.avg { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin: 0 0 32px; color: var(--mute); }
+.avg { display: flex; margin-top: 28px; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin-bottom: 32px; color: var(--mute); }
 .avg b { font-family: var(--f-display); font-weight: 400; font-size: 40px; color: var(--gold); line-height: 1; }
 
 .rv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }

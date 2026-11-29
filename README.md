@@ -58,5 +58,5 @@ the price, and the WeChat button copies the WeChat ID.
 Visitors send a star rating and a written review from the "What our guests say" section.
 Nothing shows publicly until you publish it at `/admin`. Reviews are stored in Supabase.
 Setup, the admin login and how the access rules work are in [`supabase/README.md`](./supabase/README.md).
-Until the two `NEXT_PUBLIC_SUPABASE_*` variables are set, the section shows a WhatsApp button
-instead of the form, and `/admin` says it is not set up.
+The form always shows. Until the two `NEXT_PUBLIC_SUPABASE_*` variables are set, sending a
+review fails with a short message and `/admin` says it is not set up.

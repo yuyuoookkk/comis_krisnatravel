@@ -27,8 +27,8 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOi...
 Add the same two variables in your hosting dashboard (Vercel: **Settings → Environment
 Variables**) and redeploy.
 
-Without these set, the site still builds and runs — the "Write a review" form is replaced by a WhatsApp button,
-the section shows a WhatsApp button for reviews, and `/admin` says it is not configured.
+Without these set, the site still builds and runs — the "Write a review" form shows but sending fails with a short message,
+the form shows but sending fails with a short message, and `/admin` says it is not configured.
 
 ## 3. Create your admin login
 

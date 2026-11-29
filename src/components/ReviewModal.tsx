@@ -1,8 +1,7 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { submitReview } from "@/lib/reviews"
-import { waLink } from "@/lib/contact"
+import { reviewsEnabled, submitReview } from "@/lib/reviews"
 import Stars from "./Stars"
 
 const MAX_COMMENT = 1000
@@ -100,11 +99,9 @@ export default function ReviewModal({ onClose }: { onClose: () => void }) {
 
             {error && (
               <p className="modal-err">
-                Something went wrong. Please try again, or{" "}
-                <a href={waLink("Hi! I'd like to leave a review.")} target="_blank" rel="noopener noreferrer">
-                  message us on WhatsApp
-                </a>
-                .
+                {reviewsEnabled
+                  ? "Something went wrong. Please try again."
+                  : "Reviews are not switched on yet. Please try again later."}
               </p>
             )}
 

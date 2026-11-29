@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react"
 import { fetchApprovedReviews, reviewsEnabled, type Review } from "@/lib/reviews"
-import { waLink } from "@/lib/contact"
 import ReviewModal from "./ReviewModal"
 import SectionHead from "./SectionHead"
 import Stars from "./Stars"
@@ -17,7 +16,10 @@ export default function Reviews() {
   const [open, setOpen] = useState(false)
 
   useEffect(() => {
-    if (!reviewsEnabled) return
+    if (!reviewsEnabled) {
+      setLoaded(true)
+      return
+    }
     let active = true
     fetchApprovedReviews()
       .then((d) => active && setReviews(d))
@@ -66,15 +68,9 @@ export default function Reviews() {
         )}
 
         <div className="rv-actions">
-          {reviewsEnabled ? (
-            <button type="button" className="btn btn-gold btn-lg" onClick={() => setOpen(true)}>
-              Write a review
-            </button>
-          ) : (
-            <a className="btn btn-gold btn-lg" href={waLink("Hi! I'd like to leave a review.")} target="_blank" rel="noopener noreferrer">
-              Send a review on WhatsApp
-            </a>
-          )}
+          <button type="button" className="btn btn-gold btn-lg" onClick={() => setOpen(true)}>
+            Write a review
+          </button>
         </div>
       </div>
       {open && <ReviewModal onClose={() => setOpen(false)} />}
