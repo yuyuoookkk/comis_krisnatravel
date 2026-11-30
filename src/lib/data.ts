@@ -126,18 +126,18 @@ export interface WeddingCar {
 // Add more cars here. The price is always asked on WhatsApp or WeChat.
 export const weddingCars: WeddingCar[] = [
   {
-    id: "black",
-    name: "Toyota Avanza, Black",
-    alt: "Black Toyota Avanza",
-    img: "/assets/car-avanza-black.jpg",
-    spec: "Black · Bali plate · 6 passengers",
+    id: "alphard",
+    name: "Toyota Alphard, Black",
+    alt: "Black Toyota Alphard decorated with white flowers and ribbon",
+    img: "/assets/car-alphard-black.jpg",
+    spec: "Black · white flower decoration",
   },
   {
-    id: "white",
-    name: "Toyota Avanza, White",
-    alt: "White Toyota Avanza",
-    img: "/assets/car-avanza-white.jpg",
-    spec: "White · Bali plate · 6 passengers",
+    id: "innova",
+    name: "Toyota Innova Reborn, Black",
+    alt: "Black Toyota Innova decorated with pink flowers and white ribbon",
+    img: "/assets/car-innova-black.jpg",
+    spec: "Black · pink flower decoration",
   },
 ]
 
