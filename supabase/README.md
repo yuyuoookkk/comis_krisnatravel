@@ -78,3 +78,7 @@ this repo or in a `NEXT_PUBLIC_*` variable.
 
 Approval means junk never reaches the site, but bots can still fill the table. If that
 becomes noisy, enable Supabase's built-in CAPTCHA protection or add a rate limit.
+
+## This project's settings
+
+`.env.production` already holds the project URL and the publishable key, so `npm run build` picks them up with no extra setup. For `npm run dev`, copy the same two lines into `.env.local`. Only the publishable key belongs in this project. The `sb_secret_` key must never be added here.
