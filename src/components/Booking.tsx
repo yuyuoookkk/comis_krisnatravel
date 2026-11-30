@@ -18,8 +18,8 @@ const services: Service[] = [
   ...airport.map((a) => ({
     id: `a-${a.id}`,
     group: "airport" as const,
-    label: `${a.dest} · ${a.price}k`,
-    line: `Airport pickup to ${a.dest} (IDR ${a.price}k)`,
+    label: a.price ? `${a.dest} · ${a.price}k` : a.dest,
+    line: a.price ? `Airport pickup to ${a.dest} (IDR ${a.price}k)` : `Airport pickup to ${a.dest} (please send me the fare)`,
   })),
   ...tours.map((t) => ({
     id: `t-${t.id}`,

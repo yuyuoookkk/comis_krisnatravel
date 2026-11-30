@@ -244,6 +244,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .plaque .name strong { display: block; font-family: var(--f-display); font-weight: 400; font-size: 28px; line-height: 1.15; }
 .plaque .name span { font-size: 14px; color: var(--mute); }
 .price { display: flex; align-items: baseline; gap: 8px; font-family: var(--f-display); color: var(--gold); font-variant-numeric: tabular-nums; }
+.price.ask { font-size: 20px; color: var(--mute); }
 .price small { font-family: var(--f-body); font-size: 13px; font-weight: 700; letter-spacing: 0.16em; color: var(--mute); }
 .price b { font-weight: 400; font-size: 40px; line-height: 1; }
 .more { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; color: var(--mute); }

@@ -23,13 +23,21 @@ export default function Airport() {
                   <span>{a.sub}</span>
                 </div>
               </div>
-              <div className="price" aria-label={`IDR ${a.price}k`}>
-                <small>IDR</small>
-                <b>{a.price}k</b>
-              </div>
+              {a.price ? (
+                <div className="price" aria-label={`IDR ${a.price}k`}>
+                  <small>IDR</small>
+                  <b>{a.price}k</b>
+                </div>
+              ) : (
+                <div className="price ask">Ask for fare</div>
+              )}
               <a
                 className="btn btn-gold"
-                href={waLink(`Hi! I'd like an airport pickup: Airport to ${a.dest} (IDR ${a.price}k).`)}
+                href={waLink(
+                  a.price
+                    ? `Hi! I'd like an airport pickup: Airport to ${a.dest} (IDR ${a.price}k).`
+                    : `Hi! I'd like an airport pickup: Airport to ${a.dest}. Could you send me the fare?`
+                )}
                 target="_blank"
                 rel="noopener noreferrer"
               >

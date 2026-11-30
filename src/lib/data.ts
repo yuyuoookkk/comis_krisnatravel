@@ -3,8 +3,8 @@ export interface AirportRoute {
   dest: string
   /** Small line under the destination. */
   sub: string
-  /** Thousands of rupiah: "250" means IDR 250k. */
-  price: string
+  /** Thousands of rupiah: "250" means IDR 250k. Leave it out to show "Ask for fare". */
+  price?: string
 }
 
 // Pickup from Ngurah Rai Airport (DPS), sorted by price.
@@ -14,6 +14,9 @@ export const airport: AirportRoute[] = [
   { id: "uluwatu", dest: "Uluwatu", sub: "Uluwatu area", price: "450" },
   { id: "ubud-s", dest: "Ubud South", sub: "Ubud, Selatan", price: "450" },
   { id: "ubud-n", dest: "Ubud North", sub: "Ubud, Utara", price: "550" },
+  // No fare yet: add price: "..." to show it.
+  { id: "sidemen", dest: "Sidemen", sub: "Karangasem, East Bali" },
+  { id: "lovina", dest: "Lovina", sub: "North Bali" },
 ]
 
 export interface Tour {
