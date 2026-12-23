@@ -38,7 +38,8 @@ export default function ReviewModal({ onClose }: { onClose: () => void }) {
     try {
       await submitReview({ name: n, rating, comment: c })
       setStatus("sent")
-    } catch {
+    } catch (err) {
+      console.error("Review could not be saved:", err)
       setStatus("idle")
       setError(true)
     }

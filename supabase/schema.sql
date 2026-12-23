@@ -74,3 +74,11 @@ create policy "admins delete reviews"
   on public.reviews for delete
   to authenticated
   using (public.is_admin());
+
+-- Newer Supabase projects do not expose new tables to the API by default.
+-- These grants let the rules above take effect (row-level security still decides who sees what).
+grant usage on schema public to anon, authenticated;
+grant select, insert on public.reviews to anon;
+grant select, insert, update, delete on public.reviews to authenticated;
+grant select on public.admins to authenticated;
+grant execute on function public.is_admin() to anon, authenticated;
